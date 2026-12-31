@@ -1,0 +1,78 @@
+# Replace with the real domain before deploying.
+baseURL = "https://example.org/"
+title = "Johannes Schlüter"
+theme = "duality"
+
+# English lives at "/", German at "/de/". To make German the default, set
+# defaultContentLanguage = "de" and give German weight 1 below.
+defaultContentLanguage = "en"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[outputs]
+  home = ["html"]
+  section = ["html"]
+
+[params]
+  [params.contact]
+    # Shown in the footer when set, e.g. "mail@example.org"
+    email = ""
+
+[languages]
+
+  [languages.en]
+    label = "English"
+    locale = "en"
+    weight = 1
+    [languages.en.params]
+      homeTitle = "Johannes Schlüter — Engineering & Public Service"
+      description = "Independent technical leadership in MySQL, Kubernetes and PHP — and SPD group leader on the Bezirksausschuss 18 (Untergiesing-Harlaching), Munich."
+    # "class" colours the link: tag-dev (teal) or tag-civic (brick).
+    [[languages.en.menus.main]]
+      name = "Engineering"
+      url = "/#engineering"
+      weight = 10
+      [languages.en.menus.main.params]
+        class = "tag-dev"
+    [[languages.en.menus.main]]
+      name = "Public service"
+      url = "/#public-service"
+      weight = 20
+      [languages.en.menus.main.params]
+        class = "tag-civic"
+    [[languages.en.menus.main]]
+      name = "Throughline"
+      url = "/#philosophy"
+      weight = 30
+    [[languages.en.menus.main]]
+      name = "Contact"
+      url = "/#contact"
+      weight = 40
+
+  [languages.de]
+    label = "Deutsch"
+    locale = "de"
+    weight = 2
+    [languages.de.params]
+      homeTitle = "Johannes Schlüter — Engineering & Politik"
+      description = "Unabhängige technische Führung bei MySQL, Kubernetes und PHP — und SPD-Fraktionsvorsitzender im Bezirksausschuss 18 (Untergiesing-Harlaching), München."
+    [[languages.de.menus.main]]
+      name = "Engineering"
+      url = "/#engineering"
+      weight = 10
+      [languages.de.menus.main.params]
+        class = "tag-dev"
+    [[languages.de.menus.main]]
+      name = "Politik & Ehrenamt"
+      url = "/#public-service"
+      weight = 20
+      [languages.de.menus.main.params]
+        class = "tag-civic"
+    [[languages.de.menus.main]]
+      name = "Roter Faden"
+      url = "/#philosophy"
+      weight = 30
+    [[languages.de.menus.main]]
+      name = "Kontakt"
+      url = "/#contact"
+      weight = 40

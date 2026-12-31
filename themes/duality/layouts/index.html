@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{ partial "hero.html" . }}
+
+<section class="intro">
+  <div class="container">
+    {{ .Content }}
+  </div>
+</section>
+
+<section class="tracks">
+  <div class="container">
+    <div class="tracks-grid">
+      {{ partial "track.html" (dict "path" "/engineering" "class" "dev" "id" "engineering") }}
+      <div class="track-divider"></div>
+      {{ partial "track.html" (dict "path" "/public-service" "class" "civic" "id" "public-service") }}
+    </div>
+  </div>
+</section>
+
+{{ partial "philosophy.html" . }}
+{{ partial "glance.html" . }}
+{{ end }}

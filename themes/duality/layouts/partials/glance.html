@@ -1,0 +1,19 @@
+{{ with site.GetPage "/glance" }}
+<section class="roles">
+  <div class="container">
+    <div class="roles-head">
+      <h2>{{ .Title }}</h2>
+      <p>{{ .Params.intro }}</p>
+    </div>
+    <div class="roles-grid">
+      {{- range .Pages.ByWeight }}
+      <div class="role-card {{ .Params.track }}">
+        <span class="k">{{ .Params.kicker }}</span>
+        <h3>{{ .Title }}</h3>
+        {{ .Content }}
+      </div>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,9 @@
+name = "Duality"
+license = "MIT"
+description = "A one-page personal site for people with two parallel public lives: a split hero, two timelines side by side, and a shared throughline."
+min_version = "0.158.0"
+
+[author]
+  name = "Johannes Schlüter"
+
+# Bundled fonts (static/fonts) keep their own licenses: Fraunces and IBM Plex are SIL OFL 1.1.

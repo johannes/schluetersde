@@ -1,0 +1,21 @@
+{{- /* Expects a dict: path (section path), class ("dev" | "civic"), id (anchor). */ -}}
+{{ with site.GetPage .path }}
+<div class="track {{ $.class }}" id="{{ $.id }}">
+  <div class="track-head"><span class="dot"></span><h2>{{ .Title }}</h2></div>
+  <div class="tl">
+    {{- range .Pages.ByWeight }}
+    <div class="tl-item">
+      {{ with .Params.period }}<span class="tl-year">{{ . }}</span>{{ end }}
+      <h3>{{ .Title }}</h3>
+      {{ .Content }}
+    </div>
+    {{- end }}
+    {{- range .Params.quotes }}
+    <blockquote class="quote"{{ with .lang }} lang="{{ . }}"{{ end }}>
+      “{{ .text }}”
+      <cite>— {{ .author }}{{ with .role }}, {{ . }}{{ end }}</cite>
+    </blockquote>
+    {{- end }}
+  </div>
+</div>
+{{ end }}

@@ -1,0 +1,15 @@
+<nav aria-label="Main">
+  <div class="nav-inner">
+    <a class="nav-name" href="{{ "/" | relLangURL }}#top">{{ site.Title }}</a>
+    <div class="nav-right">
+      <ul class="nav-links">
+        {{- range site.Menus.main }}
+        <li><a {{ with .Params.class }}class="{{ . }}" {{ end }}href="{{ .URL | relLangURL }}">{{ .Name }}</a></li>
+        {{- end }}
+      </ul>
+      {{- range .Translations }}
+      <a class="lang-switch" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}" title="{{ .Language.Label }}">{{ .Language.Lang | upper }}</a>
+      {{- end }}
+    </div>
+  </div>
+</nav>

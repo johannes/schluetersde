@@ -1,0 +1,8 @@
+# Keeps the pinned GitHub Actions current. HUGO_VERSION and WRANGLER_VERSION
+# in .github/workflows/deploy.yml are not covered: bump those by hand.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

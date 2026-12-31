@@ -1,0 +1,24 @@
+{{ with site.GetPage "/philosophy" }}
+{{ $d := .Params.diagram | default dict }}
+<section class="converge" id="philosophy">
+  <div class="container">
+    <h2>{{ .Title }}</h2>
+    <div class="sub">{{ .Params.subtitle }}</div>
+
+    <svg class="converge-diagram" viewBox="0 0 520 220" aria-hidden="true">
+      <path d="M20,30 C120,10 160,70 220,100" fill="none" stroke="#2E8B82" stroke-width="2.5"/>
+      <path d="M20,60 C110,50 150,90 220,105" fill="none" stroke="#2E8B82" stroke-width="1.5" opacity="0.6"/>
+      <path d="M500,30 C400,10 360,70 300,100" fill="none" stroke="#8C2A34" stroke-width="2.5"/>
+      <path d="M500,60 C410,50 370,90 300,105" fill="none" stroke="#8C2A34" stroke-width="1.5" opacity="0.6"/>
+      <circle cx="260" cy="112" r="8" fill="#F1EBDD"/>
+      <line x1="260" y1="120" x2="260" y2="180" stroke="#F1EBDD" stroke-width="2"/>
+      <rect x="190" y="180" width="140" height="30" rx="2" fill="none" stroke="#F1EBDD" stroke-width="1.5"/>
+      <text x="260" y="199" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#F1EBDD">{{ $d.center }}</text>
+      <text x="20" y="24" font-family="IBM Plex Mono, monospace" font-size="10" fill="#2E8B82">{{ $d.left }}</text>
+      <text x="410" y="24" font-family="IBM Plex Mono, monospace" font-size="10" fill="#A5424C">{{ $d.right }}</text>
+    </svg>
+
+    {{ .Content }}
+  </div>
+</section>
+{{ end }}
