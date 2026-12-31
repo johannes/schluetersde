@@ -5,4 +5,4 @@ track: civic
 weight: 20
 ---
 
-Elected by his fellow SPD members to lead their four-seat group on the district committee for 2026–2032.
+Elected by the SPD members of the district committee to lead their four-member group for the 2026–2032 term.

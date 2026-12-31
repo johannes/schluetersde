@@ -1,7 +1,7 @@
 ---
-title: "Beauftragter gegen Rechtsextremismus"
+title: "Representative against right-wing extremism"
 period: "Current"
 weight: 40
 ---
 
-One of BA18's cross-party appointees on the committee's standing effort against right-wing extremism in the district.
+One of the representatives BA18 has appointed across party lines for the committee's standing work against right-wing extremism in the district (Beauftragter gegen Rechtsextremismus).

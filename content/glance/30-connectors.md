@@ -5,4 +5,4 @@ track: dev
 weight: 30
 ---
 
-Built MySQL's PHP, Node.js and Python connectors, was PHP 5.3 release manager, and is a two-decade PECL maintainer — internals knowledge that catches costly architecture mistakes early.
+Created MySQL Connector/Node.js, led the team behind MySQL's PHP, Node.js and Python connectors, was release manager for PHP 5.3 and has maintained PECL extensions for two decades: internals knowledge that catches costly architecture mistakes early.

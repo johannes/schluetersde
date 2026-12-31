@@ -4,4 +4,4 @@ period: "Aktuell"
 weight: 40
 ---
 
-Einer der parteiübergreifend bestellten Beauftragten des BA 18 für das dauerhafte Engagement des Gremiums gegen Rechtsextremismus im Stadtbezirk.
+Einer der parteiübergreifend bestellten Beauftragten des BA 18 für die dauerhafte Arbeit des Gremiums gegen Rechtsextremismus im Stadtbezirk.

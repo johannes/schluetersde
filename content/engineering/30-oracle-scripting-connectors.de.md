@@ -4,4 +4,4 @@ period: "März 2017 – Okt. 2020"
 weight: 30
 ---
 
-Aufbau und Leitung des Teams für MySQL Scripting Connectors, das drei Produkte unter einem Dach vereinte: MySQL Connector/PHP, Connector/Node.js und Connector/Python.
+Aufbau und Leitung des Teams MySQL Scripting Connectors, das drei Produkte unter einem Dach zusammenführte: MySQL Connector/PHP, Connector/Node.js und Connector/Python.

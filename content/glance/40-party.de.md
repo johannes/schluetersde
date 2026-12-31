@@ -5,4 +5,4 @@ track: civic
 weight: 40
 ---
 
-Leitet seit 2022 den örtlichen Ortsverein und verbindet Bürgerinnen und Bürger mit Stadtratsmitgliedern und Abgeordneten.
+Leitet seit 2022 den SPD-Ortsverein Untergiesing und bringt Bürgerinnen und Bürger mit Stadtratsmitgliedern und Abgeordneten zusammen.

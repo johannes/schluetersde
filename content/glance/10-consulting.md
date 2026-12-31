@@ -5,4 +5,4 @@ track: dev
 weight: 10
 ---
 
-Available for engineering leadership, Kubernetes/container orchestration and MySQL high-availability & scaling work — built on a decade-plus leading teams at Oracle's MySQL organisation.
+Available for engineering leadership, Kubernetes and container orchestration, and MySQL high-availability and scaling work, backed by nearly two decades of MySQL engineering at MySQL AB, Sun and Oracle.

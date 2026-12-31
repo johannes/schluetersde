@@ -7,4 +7,4 @@ hero:
   scroll: "scrollen ↓"
 ---
 
-Johannes hat fast zwei Jahrzehnte lang Engineering-Teams geleitet und {{< accent teal >}}übersetzt, was ein Unternehmen wirklich braucht{{< /accent >}} – in Architektur, Roadmaps und Code, der unter Druck standhält. Das bringt er jetzt selbstständig ein. In seinem Viertel macht er dieselbe Arbeit mit anderem Material – Menschen, Sitzungen und widerstreitenden Interessen – als gewählter {{< accent brick >}}SPD-Fraktionsvorsitzender{{< /accent >}} im Bezirksausschuss 18 (Untergiesing-Harlaching) in München.
+Seit zwei Jahrzehnten arbeitet Johannes in der MySQL- und PHP-Entwicklung und {{< accent teal >}}übersetzt, was ein Unternehmen wirklich braucht{{< /accent >}}, in Architektur, Roadmaps und Code, die auch unter Druck halten – zuletzt als Engineering Manager bei Oracle. Heute bietet er das selbstständig an, als technische Führungskraft und Berater. In seinem Viertel macht er dieselbe Arbeit mit anderem Material – Menschen, Sitzungen und widerstreitenden Interessen – als gewählter {{< accent brick >}}SPD-Fraktionsvorsitzender{{< /accent >}} im Bezirksausschuss 18 Untergiesing-Harlaching in München.

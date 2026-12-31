@@ -5,4 +5,4 @@ track: dev
 weight: 10
 ---
 
-Verfügbar für Engineering Leadership, Kubernetes/Container-Orchestrierung sowie Hochverfügbarkeit und Skalierung von MySQL – aufbauend auf mehr als einem Jahrzehnt Teamführung in Oracles MySQL-Organisation.
+Verfügbar für Engineering Leadership, Kubernetes und Container-Orchestrierung sowie Hochverfügbarkeit und Skalierung von MySQL – auf Basis von fast zwei Jahrzehnten MySQL-Engineering bei MySQL AB, Sun und Oracle.

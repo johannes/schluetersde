@@ -4,4 +4,4 @@ period: "Jun 2010 – Mar 2017"
 weight: 40
 ---
 
-Spent five years making MySQL better for PHP developers and PHP better for MySQL users, then created and built **MySQL Connector/Node.js** from scratch — a new product opening MySQL to the Node.js ecosystem.
+Spent five years making MySQL better for PHP developers and PHP better for MySQL users, then created **MySQL Connector/Node.js** from scratch: a new product that opened MySQL to the Node.js ecosystem.

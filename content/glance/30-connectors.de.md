@@ -1,8 +1,8 @@
 ---
-title: "Zwei Jahrzehnte Connector-Tiefe"
+title: "Connector-Know-how aus zwei Jahrzehnten"
 kicker: "PHP, Node.js & Python"
 track: dev
 weight: 30
 ---
 
-Hat die PHP-, Node.js- und Python-Connectoren von MySQL gebaut, war Release Manager von PHP 5.3 und ist seit zwei Jahrzehnten PECL-Maintainer – Wissen aus dem Inneren der Systeme, das teure Architekturfehler früh abfängt.
+Hat MySQL Connector/Node.js geschaffen, das Team hinter den PHP-, Node.js- und Python-Connectoren von MySQL geleitet, war Release Manager von PHP 5.3 und pflegt seit zwei Jahrzehnten PECL-Extensions – Wissen aus dem Inneren der Systeme, das teure Architekturfehler früh abfängt.

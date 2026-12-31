@@ -26,7 +26,7 @@ disableKinds = ["taxonomy", "term"]
     weight = 1
     [languages.en.params]
       homeTitle = "Johannes Schlüter — Engineering & Public Service"
-      description = "Independent technical leadership in MySQL, Kubernetes and PHP — and SPD group leader on the Bezirksausschuss 18 (Untergiesing-Harlaching), Munich."
+      description = "Independent technical leadership for MySQL, Kubernetes and PHP — and SPD group leader on Munich's district committee for Untergiesing-Harlaching (Bezirksausschuss 18)."
     # "class" colours the link: tag-dev (teal) or tag-civic (brick).
     [[languages.en.menus.main]]
       name = "Engineering"
@@ -55,7 +55,7 @@ disableKinds = ["taxonomy", "term"]
     weight = 2
     [languages.de.params]
       homeTitle = "Johannes Schlüter — Engineering & Politik"
-      description = "Unabhängige technische Führung bei MySQL, Kubernetes und PHP — und SPD-Fraktionsvorsitzender im Bezirksausschuss 18 (Untergiesing-Harlaching), München."
+      description = "Unabhängige technische Führung für MySQL, Kubernetes und PHP – und SPD-Fraktionsvorsitzender im Bezirksausschuss 18 (Untergiesing-Harlaching) in München."
     [[languages.de.menus.main]]
       name = "Engineering"
       url = "/#engineering"
