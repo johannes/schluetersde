@@ -35,18 +35,23 @@ To make German the default language, set `defaultContentLanguage = "de"` in `hug
 
 ## Deployment (Cloudflare Pages via GitHub Actions)
 
-`.github/workflows/deploy.yml` builds the site with a pinned Hugo on every push and pull request, then uploads `public/` to Cloudflare Pages with Wrangler. A push to `main` goes live. A pull request from a branch of this repository gets a preview at `https://<branch>.<project>.pages.dev`. Until the two secrets below exist (and always for forks and Dependabot), the workflow only builds and leaves a warning.
+`.github/workflows/deploy.yml` builds the site with a pinned Hugo on every push and pull request, then uploads `public/` to Cloudflare Pages with Wrangler. A push to `hugo` (the Pages project's production branch) goes live. A pull request from a branch of this repository gets a preview at `https://<branch>.<project>.pages.dev`. Until the two secrets below exist (and always for forks and Dependabot), the workflow only builds and leaves a warning.
 
 The build runs with `--panicOnWarning`, so a deprecation warning after a Hugo upgrade fails the build instead of slipping through.
 
 One-time setup:
 
-1. Create the Pages project as a direct-upload project. Do **not** connect it to Git in the Cloudflare dashboard, or Cloudflare would build every push a second time:
-   `npx wrangler pages project create johannes-schlueter --production-branch=main`
-   The name must match `PAGES_PROJECT` in the workflow.
-2. In the Cloudflare dashboard, create an API token (My Profile → API Tokens → Custom token) with the permission *Account → Cloudflare Pages → Edit*.
-3. In the GitHub repository, under Settings → Secrets and variables → Actions, add the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. The account ID is shown in the dashboard under Workers & Pages.
-4. Add the domain under the Pages project's Custom domains, and set `baseURL` in `hugo.toml` to it.
+1. In the Cloudflare dashboard, create an API token: Manage Account → Account API Tokens → Create Token → Custom token, with the permission *Account → Cloudflare Pages → Edit*. The account ID is the 32-character hex string in the dashboard URL after you log in (`dash.cloudflare.com/<account-id>/…`).
+2. Create the Pages project as a direct-upload project (no Node needed). The name must match `PAGES_PROJECT` in the workflow, and `production_branch` must be the branch the workflow deploys live:
+   ```
+   curl -sS -X POST "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects" \
+     -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" \
+     --data '{"name":"johannes-schlueter","production_branch":"hugo"}'
+   ```
+   Do **not** also connect the repository to Pages in the dashboard: that makes a second, Git-built project. A direct-upload project cannot be switched to Git integration later, and its production branch can only be changed through the API (`PATCH` the same URL plus `/johannes-schlueter` with `{"production_branch":"…"}`).
+3. In the GitHub repository, under Settings → Secrets and variables → Actions, add the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+4. Push to `hugo`. (The Actions tab only offers *Run workflow* once the workflow is also on the repository's default branch.)
+5. Add the domain under the Pages project's Custom domains, and set `baseURL` in `hugo.toml` to it. An apex domain (`example.de`) needs its DNS (nameservers) on Cloudflare; a subdomain only needs a CNAME to `johannes-schlueter.pages.dev`, added after the dashboard step.
 
 Hugo and Wrangler versions are pinned in the workflow's `env:` block; bump them by hand. Dependabot (`.github/dependabot.yml`) keeps the GitHub Actions themselves up to date.
 

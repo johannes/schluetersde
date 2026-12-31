@@ -1,13 +1,14 @@
 name: Build and deploy
 
 # Builds the site with a pinned Hugo and uploads ./public to Cloudflare Pages.
-# Pushes to main go live; pull requests from branches of this repository get a
-# preview at https://<branch>.<project>.pages.dev. Without the two Cloudflare
-# secrets (forks, Dependabot, or before setup) the site is only built.
+# Pushes to hugo (the Pages production branch) go live; pull requests from
+# branches of this repository get a preview at https://<branch>.<project>.pages.dev.
+# Without the two Cloudflare secrets (forks, Dependabot, or before setup) the
+# site is only built.
 
 on:
   push:
-    branches: [main]
+    branches: [hugo]
   pull_request:
   workflow_dispatch:
 
@@ -73,7 +74,7 @@ jobs:
           COMMIT_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
           WRANGLER_SEND_METRICS: "false"
         run: |
-          # A deployment to the project's production branch (main) goes live;
+          # A deployment to the project's production branch (hugo) goes live;
           # any other branch name makes it a preview.
           branch="${GITHUB_HEAD_REF:-$GITHUB_REF_NAME}"
           npx --yes "wrangler@${WRANGLER_VERSION}" pages deploy public \
